@@ -46,10 +46,10 @@
     <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
     <maven-checkstyle-plugin.version>3.6.0</maven-checkstyle-plugin.version>
     <checkstyle.version>14.3.0</checkstyle.version>
-    <spotless-maven-plugin.version>3.10.4</spotless-maven-plugin.version>
+    <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
     <google-java-format.version>1.36.1</google-java-format.version>
     <spotbugs-maven-plugin.version>4.10.5.0</spotbugs-maven-plugin.version>
-    <jacoco-maven-plugin.version>0.8.15</jacoco-maven-plugin.version>
+    <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
     <central-publishing-plugin.version>0.12.0</central-publishing-plugin.version>
 
     <!-- Maven Central: false leaves a deployment VALIDATED to Publish or Drop in the Central Portal;
