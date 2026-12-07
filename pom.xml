@@ -6,7 +6,7 @@
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>4.1.1</version>
+    <version>4.2.0</version>
     <relativePath />
   </parent>
 
@@ -31,8 +31,8 @@
     <java.version>21</java.version>
 
     <!-- Dependency Versions -->
-    <aws-sdk.version>2.55.16</aws-sdk.version>
-    <amazon-sqs-java-messaging-lib.version>2.1.4</amazon-sqs-java-messaging-lib.version>
+    <aws-sdk.version>2.59.16</aws-sdk.version>
+    <amazon-sqs-java-messaging-lib.version>2.1.5</amazon-sqs-java-messaging-lib.version>
     <spring-retry.version>2.0.13</spring-retry.version>
     <swaggeraem4j.version>4.1.0</swaggeraem4j.version>
 
@@ -45,7 +45,7 @@
     <!-- Plugin Versions (not managed by Spring Boot) -->
     <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
     <maven-checkstyle-plugin.version>3.6.0</maven-checkstyle-plugin.version>
-    <checkstyle.version>14.3.0</checkstyle.version>
+    <checkstyle.version>14.5.0</checkstyle.version>
     <spotless-maven-plugin.version>3.10.4</spotless-maven-plugin.version>
     <google-java-format.version>1.36.1</google-java-format.version>
     <spotbugs-maven-plugin.version>4.10.5.0</spotbugs-maven-plugin.version>
